@@ -5,3 +5,9 @@
 # https://translate.discourse.org/
 
 sv:
+  theme_metadata:
+    description: "Visa ett ämnes innehåll bredvid ämneslistan för en tagg eller kategori"
+    settings:
+      inherit_parent_sidebar: >
+        Om rutan är markerad ärver underkategorier sidofältet från sin överordnade kategori (såvida underkategorin inte har ett eget sidofält). <p>Om rutan inte är markerad visas ett sidofält för underkategorier bara om ett har angetts.</p>
+      stick_on_scroll: "När rutan är markerad hålls sidofältet kvar på plats medan du rullar sidan"
